@@ -50,14 +50,13 @@ Data introspection
     participate in metaprob)   [JAR's reverse engineering of VKM]
 
 Sources:
-  1 metaprob poster (if not otherwise attributed)
-  2 alex
-  3 alexey's design-choices document
+  - 1 metaprob poster (if not otherwise attributed)
+  - 2 alex
+  - 3 alexey's design-choices document
 
 
 
-
-[junkyard
+### junkyard
 
 Trace address control #89
 
