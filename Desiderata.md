@@ -85,6 +85,7 @@ Should be possible to express model specification and inference method independe
        - 'diff' (summarizing the differences between two data values)
        - 'patch' (the inverse of 'diff')
        - search - does a given scalar occur in a given datum?
+       - debuggers, inspectors
        - serialization
        - garbage collection
   - In languages like Java, these operations are provided without
