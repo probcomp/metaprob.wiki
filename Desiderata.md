@@ -17,8 +17,8 @@ Should be possible to express model specification and inference method independe
   - verification
   - simple inference programs (e.g. compact dispatch logic) 2
 
-### Help in teaching probabilistic modeling and inference
-  AND PPL implementation
+### Help in teaching about this stuff: probabilistic modeling and inference,
+  as well as how probabilistic programming language implementations work
     [Important: When we talk about teaching, who do we imagine is
       typically being taught (in each case)?]
 
