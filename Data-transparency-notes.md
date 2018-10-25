@@ -1,12 +1,20 @@
 The following is JAR's reverse engineering of what VKM has said,
 and of the Metaprob design as inherited from Alexey.
 It is not something JAR has committed to or necessarily even 
-cares about personally.  
+cares about personally.  It is offered as a way to draw other
+people out regarding this idea, which I have not seen spelled
+out with enough explicitness to be actionable.
 
   - Roughly speaking, data transparency means that all data bottoms out
     in scalars (things with simple structure, like numbers).  There are no encapsulations (e.g. functions)
     that can't be broken by some hammer that is provided (perhaps behind
     glass).
+  - Another word might be 'first-order'.  Functions can take grounded
+    values as arguments and return them as values, but they don't take
+    functions.  (ADT instances are a kind of function.)  They can take
+    representations of functions, which they then interpret, but not
+    the functions themselves.  Examples of first-order programming languages
+    are machine code, Lisp 1.5, 3-Lisp, TRAC, Pascal, SNOBOL3.
   - I think it might be nice
     to have full data transparency - 3-Lisp, for example, has it - but
     if there is no application for it that we care about, then
